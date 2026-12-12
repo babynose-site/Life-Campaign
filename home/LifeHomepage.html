@@ -688,66 +688,85 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
+          
           <!-- Social Links (editable placeholders, no fake URLs) -->
+          <div class="flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">شبکه‌های اجتماعی رسمی)</p>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="#contact" aria-label="لینک رسمی اینستاگرام کمپین LIFE" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ig-grad-contact" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#FFDC80"></stop>
+                      <stop offset="30%" stop-color="#F77737"></stop>
+                      <stop offset="65%" stop-color="#E1306C"></stop>
+                      <stop offset="100%" stop-color="#833AB4"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="24" height="24" rx="6" fill="url(#ig-grad-contact)"></rect>
+                  <path fill="#FFFFFF" d="M12 6.86A5.14 5.14 0 1 0 17.14 12 5.14 5.14 0 0 0 12 6.86Zm0 8.48A3.34 3.34 0 1 1 15.34 12 3.34 3.34 0 0 1 12 15.34Zm6.55-8.68a1.2 1.2 0 1 1-1.2-1.2 1.2 1.2 0 0 1 1.2 1.2Z"></path>
+                  <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="4.4" fill="none" stroke="#FFFFFF" stroke-width="1.6"></rect>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="#contact" aria-label="لینک رسمی تلگرام کمپین LIFE" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="12" fill="#26A5E4"></circle>
+                  <path fill="#FFFFFF" d="M17.47 7.22a.9.9 0 0 0-.96-.14L5.98 11.15a.73.73 0 0 0 .05 1.37l2.7.9 1.04 3.26a.67.67 0 0 0 1.12.27l1.56-1.58 2.76 2.03a.85.85 0 0 0 1.33-.52l1.87-8.91a.9.9 0 0 0-.31-.75Zm-7.43 5.88 5.02-3.13-3.86 3.83-.22 1.8-.94-2.5Z"></path>
+                </svg>
+                <span>Telegram</span>
+              </a>
+              <a href="#contact" aria-label="لینک رسمی لینکدین کمپین LIFE" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="24" height="24" rx="4" fill="#0A66C2"></rect>
+                  <path fill="#FFFFFF" d="M7.5 9.8H5.1v7.7h2.4V9.8Zm-1.2-3.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8Zm12.6 7.1c0-2.1-1.1-3.4-3-3.4-1.3 0-2 .7-2.3 1.3V9.8h-2.3v7.7h2.4v-4.2c0-.3 0-.6.1-.8.2-.5.7-1 1.4-1 1 0 1.4.8 1.4 1.9v4.1h2.3V13Z"></path>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
 
-<!-- Official Contact & Social Links -->
-<div class="flex flex-col gap-gutter-sm">
-  <p data-design-text-token="label-md"
-     class="font-label text-label-md text-light-on-surface">
-    راه‌های ارتباطی رسمی کمپین LIFE
-  </p>
+        <!-- Contact Form (Backend-ready UI) -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" novalidate class="p-gutter-lg md:p-gutter-xl rounded-xl bg-light-background border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-name" class="font-label text-label-md text-light-on-surface">نام و نام خانوادگی</label>
+                <input id="contact-name" name="name" type="text" required placeholder="مثال: سارا محمدی" class="rounded-md border border-light-outline-variant bg-light-background text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-email" class="font-label text-label-md text-light-on-surface">ایمیل</label>
+                <input id="contact-email" name="email" type="email" required dir="ltr" placeholder="name@example.org" class="rounded-md border border-light-outline-variant bg-light-background text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+              </div>
+            </div>
 
-  <div class="flex flex-wrap items-center gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="contact-subject" class="font-label text-label-md text-light-on-surface">موضوع پیام</label>
+              <input id="contact-subject" name="subject" type="text" required placeholder="همکاری علمی، پرسش آموزشی یا ارتباط رسانه‌ای" class="rounded-md border border-light-outline-variant bg-light-background text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+            </div>
 
-    <!-- Email -->
-    <a href="mailto:lifecampaign1403@gmail.com"
-       aria-label="ارسال ایمیل به کمپین LIFE"
-       class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
-      <span class="material-symbols-outlined" aria-hidden="true">mail</span>
-      <span>Email</span>
-    </a>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="contact-message" class="font-label text-label-md text-light-on-surface">متن پیام</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="پیام خود را اینجا بنویسید..." class="rounded-md border border-light-outline-variant bg-light-background text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary"></textarea>
+            </div>
 
-    <!-- Phone: replace the placeholder with the official number -->
-    <a href="tel:+98XXXXXXXXXX"
-       aria-label="تماس تلفنی با کمپین LIFE"
-       class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
-      <span class="material-symbols-outlined" aria-hidden="true">call</span>
-      <span>Phone</span>
-    </a>
+            <div id="contact-feedback" hidden role="status" class="p-gutter-md rounded-md font-body text-body-sm"></div>
 
-    <!-- Instagram -->
-    <a href="https://www.instagram.com/lifecampaign_iran/"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="صفحه رسمی اینستاگرام کمپین LIFE"
-       class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
-      <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
-      <span>Instagram</span>
-    </a>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant">رابط فرم آماده اتصال به سامانه ایمیل یا Google Sheets است.</span>
+              <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span>ارسال پیام</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
 
-    <!-- Telegram -->
-    <a href="https://t.me/lifecampaign_iran"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="صفحه رسمی تلگرام کمپین LIFE"
-       class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
-      <span class="material-symbols-outlined" aria-hidden="true">send</span>
-      <span>Telegram</span>
-    </a>
-
-    <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/company/life-campaign/"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="صفحه رسمی لینکدین کمپین LIFE"
-       class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-background border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md shadow-sm">
-      <span class="material-symbols-outlined" aria-hidden="true">business</span>
-      <span>LinkedIn</span>
-    </a>
-
-  </div>
-</div>
-
+  </main>
+  
 
   <!-- 11. Footer -->
   <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-section-sm">
