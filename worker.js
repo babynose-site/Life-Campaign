@@ -1,17 +1,3 @@
-  "name": "life-campaign",
-  "compatibility_date": "2026-12-12",
-  "assets": {
-    "directory": "."
-  },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "life-campaign-db",
-      "database_id": "b264c2a6-cb0c-43f8-82e9-9f5a03f4fa31"
-    }
-  ]
-}
-
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
